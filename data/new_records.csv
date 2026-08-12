@@ -1,0 +1,11 @@
+date,shift,area,line,station,problem_description,root_cause,corrective_action,attended_by,status
+2028-10-01,A,Machining,Line 10,Station 2,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-10-02,B,Assembly,Line 15,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-10-03,C,Machining,Line 20,Station 6,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-10-04,A,Assembly,Line 25,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-10-05,B,Machining,Line 30,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-10-06,C,Assembly,Line 35,Station 3,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-10-07,A,Machining,Line 5,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-10-08,B,Assembly,Line 12,Station 7,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-10-09,C,Machining,Line 18,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-10-10,A,Assembly,Line 22,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,John,Closed

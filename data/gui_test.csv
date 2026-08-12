@@ -1,0 +1,4 @@
+date,shift,area,line,station,problem_description,root_cause,corrective_action,attended_by,status
+2028-11-01,A,Machining,Line 10,Station 2,Motor overheating severely,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-11-02,B,Assembly,Line 15,Station 4,Hydraulic pressure dropping,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-11-03,C,Machining,Line 20,Station 6,Conveyor belt stopped suddenly,Sensor failure,Replaced sensor,David,Closed

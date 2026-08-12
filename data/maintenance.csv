@@ -1,0 +1,1001 @@
+date,shift,area,line,station,problem_description,root_cause,corrective_action,attended_by,status
+2026-01-01,A,Machining,Line 1,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-01-02,B,Assembly,Line 2,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-01-03,C,Machining,Line 3,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-01-04,A,Assembly,Line 4,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-01-05,B,Machining,Line 5,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-01-06,C,Assembly,Line 6,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-01-07,A,Machining,Line 7,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-01-08,B,Assembly,Line 8,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-01-09,C,Machining,Line 9,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-01-10,A,Assembly,Line 10,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-01-11,B,Machining,Line 11,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-01-12,C,Assembly,Line 12,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-01-13,A,Machining,Line 13,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-01-14,B,Assembly,Line 14,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-01-15,C,Machining,Line 15,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-01-16,A,Assembly,Line 16,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-01-17,B,Machining,Line 17,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-01-18,C,Assembly,Line 18,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-01-19,A,Machining,Line 19,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-01-20,B,Assembly,Line 20,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-01-21,C,Machining,Line 21,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-01-22,A,Assembly,Line 22,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-01-23,B,Machining,Line 23,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-01-24,C,Assembly,Line 24,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-01-25,A,Machining,Line 25,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-01-26,B,Assembly,Line 26,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-01-27,C,Machining,Line 27,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-01-28,A,Assembly,Line 28,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-01-29,B,Machining,Line 29,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-01-30,C,Assembly,Line 30,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-01-31,A,Machining,Line 31,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-02-01,B,Assembly,Line 32,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-02-02,C,Machining,Line 33,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-02-03,A,Assembly,Line 34,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-02-04,B,Machining,Line 35,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-02-05,C,Assembly,Line 36,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-02-06,A,Machining,Line 37,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-02-07,B,Assembly,Line 1,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-02-08,C,Machining,Line 2,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-02-09,A,Assembly,Line 3,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-02-10,B,Machining,Line 4,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-02-11,C,Assembly,Line 5,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-02-12,A,Machining,Line 6,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-02-13,B,Assembly,Line 7,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-02-14,C,Machining,Line 8,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-02-15,A,Assembly,Line 9,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-02-16,B,Machining,Line 10,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-02-17,C,Assembly,Line 11,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-02-18,A,Machining,Line 12,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-02-19,B,Assembly,Line 13,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-02-20,C,Machining,Line 14,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-02-21,A,Assembly,Line 15,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-02-22,B,Machining,Line 16,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-02-23,C,Assembly,Line 17,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-02-24,A,Machining,Line 18,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-02-25,B,Assembly,Line 19,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-02-26,C,Machining,Line 20,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-02-27,A,Assembly,Line 21,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-02-28,B,Machining,Line 22,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-03-01,C,Assembly,Line 23,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-03-02,A,Machining,Line 24,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-03-03,B,Assembly,Line 25,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-03-04,C,Machining,Line 26,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-03-05,A,Assembly,Line 27,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-03-06,B,Machining,Line 28,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-03-07,C,Assembly,Line 29,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-03-08,A,Machining,Line 30,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-03-09,B,Assembly,Line 31,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-03-10,C,Machining,Line 32,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-03-11,A,Assembly,Line 33,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-03-12,B,Machining,Line 34,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-03-13,C,Assembly,Line 35,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-03-14,A,Machining,Line 36,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-03-15,B,Assembly,Line 37,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-03-16,C,Machining,Line 1,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-03-17,A,Assembly,Line 2,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-03-18,B,Machining,Line 3,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-03-19,C,Assembly,Line 4,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-03-20,A,Machining,Line 5,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-03-21,B,Assembly,Line 6,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-03-22,C,Machining,Line 7,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-03-23,A,Assembly,Line 8,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-03-24,B,Machining,Line 9,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-03-25,C,Assembly,Line 10,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-03-26,A,Machining,Line 11,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-03-27,B,Assembly,Line 12,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-03-28,C,Machining,Line 13,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-03-29,A,Assembly,Line 14,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-03-30,B,Machining,Line 15,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-03-31,C,Assembly,Line 16,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-04-01,A,Machining,Line 17,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-04-02,B,Assembly,Line 18,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-04-03,C,Machining,Line 19,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-04-04,A,Assembly,Line 20,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-04-05,B,Machining,Line 21,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-04-06,C,Assembly,Line 22,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-04-07,A,Machining,Line 23,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-04-08,B,Assembly,Line 24,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-04-09,C,Machining,Line 25,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-04-10,A,Assembly,Line 26,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-04-11,B,Machining,Line 27,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-04-12,C,Assembly,Line 28,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-04-13,A,Machining,Line 29,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-04-14,B,Assembly,Line 30,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-04-15,C,Machining,Line 31,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-04-16,A,Assembly,Line 32,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-04-17,B,Machining,Line 33,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-04-18,C,Assembly,Line 34,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-04-19,A,Machining,Line 35,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-04-20,B,Assembly,Line 36,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-04-21,C,Machining,Line 37,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-04-22,A,Assembly,Line 1,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-04-23,B,Machining,Line 2,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-04-24,C,Assembly,Line 3,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-04-25,A,Machining,Line 4,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-04-26,B,Assembly,Line 5,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-04-27,C,Machining,Line 6,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-04-28,A,Assembly,Line 7,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-04-29,B,Machining,Line 8,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-04-30,C,Assembly,Line 9,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-05-01,A,Machining,Line 10,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-05-02,B,Assembly,Line 11,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-05-03,C,Machining,Line 12,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-05-04,A,Assembly,Line 13,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-05-05,B,Machining,Line 14,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-05-06,C,Assembly,Line 15,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-05-07,A,Machining,Line 16,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-05-08,B,Assembly,Line 17,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-05-09,C,Machining,Line 18,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-05-10,A,Assembly,Line 19,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-05-11,B,Machining,Line 20,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-05-12,C,Assembly,Line 21,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-05-13,A,Machining,Line 22,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-05-14,B,Assembly,Line 23,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-05-15,C,Machining,Line 24,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-05-16,A,Assembly,Line 25,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-05-17,B,Machining,Line 26,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-05-18,C,Assembly,Line 27,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-05-19,A,Machining,Line 28,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-05-20,B,Assembly,Line 29,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-05-21,C,Machining,Line 30,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-05-22,A,Assembly,Line 31,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-05-23,B,Machining,Line 32,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-05-24,C,Assembly,Line 33,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-05-25,A,Machining,Line 34,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-05-26,B,Assembly,Line 35,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-05-27,C,Machining,Line 36,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-05-28,A,Assembly,Line 37,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-05-29,B,Machining,Line 1,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-05-30,C,Assembly,Line 2,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-05-31,A,Machining,Line 3,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-06-01,B,Assembly,Line 4,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-06-02,C,Machining,Line 5,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-06-03,A,Assembly,Line 6,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-06-04,B,Machining,Line 7,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-06-05,C,Assembly,Line 8,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-06-06,A,Machining,Line 9,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-06-07,B,Assembly,Line 10,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-06-08,C,Machining,Line 11,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-06-09,A,Assembly,Line 12,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-06-10,B,Machining,Line 13,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-06-11,C,Assembly,Line 14,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-06-12,A,Machining,Line 15,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-06-13,B,Assembly,Line 16,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-06-14,C,Machining,Line 17,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-06-15,A,Assembly,Line 18,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-06-16,B,Machining,Line 19,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-06-17,C,Assembly,Line 20,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-06-18,A,Machining,Line 21,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-06-19,B,Assembly,Line 22,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-06-20,C,Machining,Line 23,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-06-21,A,Assembly,Line 24,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-06-22,B,Machining,Line 25,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-06-23,C,Assembly,Line 26,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-06-24,A,Machining,Line 27,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-06-25,B,Assembly,Line 28,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-06-26,C,Machining,Line 29,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-06-27,A,Assembly,Line 30,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-06-28,B,Machining,Line 31,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-06-29,C,Assembly,Line 32,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-06-30,A,Machining,Line 33,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-07-01,B,Assembly,Line 34,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-07-02,C,Machining,Line 35,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-07-03,A,Assembly,Line 36,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-07-04,B,Machining,Line 37,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-07-05,C,Assembly,Line 1,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-07-06,A,Machining,Line 2,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-07-07,B,Assembly,Line 3,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-07-08,C,Machining,Line 4,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-07-09,A,Assembly,Line 5,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-07-10,B,Machining,Line 6,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-07-11,C,Assembly,Line 7,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-07-12,A,Machining,Line 8,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-07-13,B,Assembly,Line 9,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-07-14,C,Machining,Line 10,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-07-15,A,Assembly,Line 11,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-07-16,B,Machining,Line 12,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-07-17,C,Assembly,Line 13,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-07-18,A,Machining,Line 14,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-07-19,B,Assembly,Line 15,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-07-20,C,Machining,Line 16,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-07-21,A,Assembly,Line 17,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-07-22,B,Machining,Line 18,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-07-23,C,Assembly,Line 19,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-07-24,A,Machining,Line 20,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-07-25,B,Assembly,Line 21,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-07-26,C,Machining,Line 22,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-07-27,A,Assembly,Line 23,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-07-28,B,Machining,Line 24,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-07-29,C,Assembly,Line 25,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-07-30,A,Machining,Line 26,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-07-31,B,Assembly,Line 27,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-08-01,C,Machining,Line 28,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-08-02,A,Assembly,Line 29,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-08-03,B,Machining,Line 30,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-08-04,C,Assembly,Line 31,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-08-05,A,Machining,Line 32,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-08-06,B,Assembly,Line 33,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-08-07,C,Machining,Line 34,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-08-08,A,Assembly,Line 35,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-08-09,B,Machining,Line 36,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-08-10,C,Assembly,Line 37,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-08-11,A,Machining,Line 1,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-08-12,B,Assembly,Line 2,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-08-13,C,Machining,Line 3,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-08-14,A,Assembly,Line 4,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-08-15,B,Machining,Line 5,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-08-16,C,Assembly,Line 6,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-08-17,A,Machining,Line 7,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-08-18,B,Assembly,Line 8,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-08-19,C,Machining,Line 9,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-08-20,A,Assembly,Line 10,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-08-21,B,Machining,Line 11,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-08-22,C,Assembly,Line 12,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-08-23,A,Machining,Line 13,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-08-24,B,Assembly,Line 14,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-08-25,C,Machining,Line 15,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-08-26,A,Assembly,Line 16,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-08-27,B,Machining,Line 17,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-08-28,C,Assembly,Line 18,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-08-29,A,Machining,Line 19,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-08-30,B,Assembly,Line 20,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-08-31,C,Machining,Line 21,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-09-01,A,Assembly,Line 22,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-09-02,B,Machining,Line 23,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-09-03,C,Assembly,Line 24,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-09-04,A,Machining,Line 25,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-09-05,B,Assembly,Line 26,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-09-06,C,Machining,Line 27,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-09-07,A,Assembly,Line 28,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-09-08,B,Machining,Line 29,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-09-09,C,Assembly,Line 30,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-09-10,A,Machining,Line 31,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-09-11,B,Assembly,Line 32,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-09-12,C,Machining,Line 33,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-09-13,A,Assembly,Line 34,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-09-14,B,Machining,Line 35,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-09-15,C,Assembly,Line 36,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-09-16,A,Machining,Line 37,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-09-17,B,Assembly,Line 1,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-09-18,C,Machining,Line 2,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-09-19,A,Assembly,Line 3,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-09-20,B,Machining,Line 4,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-09-21,C,Assembly,Line 5,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-09-22,A,Machining,Line 6,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-09-23,B,Assembly,Line 7,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-09-24,C,Machining,Line 8,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-09-25,A,Assembly,Line 9,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-09-26,B,Machining,Line 10,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-09-27,C,Assembly,Line 11,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-09-28,A,Machining,Line 12,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-09-29,B,Assembly,Line 13,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-09-30,C,Machining,Line 14,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-10-01,A,Assembly,Line 15,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-10-02,B,Machining,Line 16,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-10-03,C,Assembly,Line 17,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-10-04,A,Machining,Line 18,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-10-05,B,Assembly,Line 19,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-10-06,C,Machining,Line 20,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-10-07,A,Assembly,Line 21,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-10-08,B,Machining,Line 22,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-10-09,C,Assembly,Line 23,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-10-10,A,Machining,Line 24,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-10-11,B,Assembly,Line 25,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-10-12,C,Machining,Line 26,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-10-13,A,Assembly,Line 27,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-10-14,B,Machining,Line 28,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-10-15,C,Assembly,Line 29,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-10-16,A,Machining,Line 30,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-10-17,B,Assembly,Line 31,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-10-18,C,Machining,Line 32,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-10-19,A,Assembly,Line 33,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-10-20,B,Machining,Line 34,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-10-21,C,Assembly,Line 35,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-10-22,A,Machining,Line 36,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-10-23,B,Assembly,Line 37,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-10-24,C,Machining,Line 1,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-10-25,A,Assembly,Line 2,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-10-26,B,Machining,Line 3,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-10-27,C,Assembly,Line 4,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-10-28,A,Machining,Line 5,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-10-29,B,Assembly,Line 6,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-10-30,C,Machining,Line 7,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-10-31,A,Assembly,Line 8,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-11-01,B,Machining,Line 9,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-11-02,C,Assembly,Line 10,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-11-03,A,Machining,Line 11,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-11-04,B,Assembly,Line 12,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-11-05,C,Machining,Line 13,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-11-06,A,Assembly,Line 14,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-11-07,B,Machining,Line 15,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-11-08,C,Assembly,Line 16,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-11-09,A,Machining,Line 17,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-11-10,B,Assembly,Line 18,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-11-11,C,Machining,Line 19,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-11-12,A,Assembly,Line 20,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-11-13,B,Machining,Line 21,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-11-14,C,Assembly,Line 22,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-11-15,A,Machining,Line 23,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-11-16,B,Assembly,Line 24,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-11-17,C,Machining,Line 25,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-11-18,A,Assembly,Line 26,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-11-19,B,Machining,Line 27,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-11-20,C,Assembly,Line 28,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-11-21,A,Machining,Line 29,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-11-22,B,Assembly,Line 30,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-11-23,C,Machining,Line 31,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-11-24,A,Assembly,Line 32,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-11-25,B,Machining,Line 33,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-11-26,C,Assembly,Line 34,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-11-27,A,Machining,Line 35,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-11-28,B,Assembly,Line 36,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-11-29,C,Machining,Line 37,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-11-30,A,Assembly,Line 1,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-12-01,B,Machining,Line 2,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-12-02,C,Assembly,Line 3,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-12-03,A,Machining,Line 4,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-12-04,B,Assembly,Line 5,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-12-05,C,Machining,Line 6,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-12-06,A,Assembly,Line 7,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-12-07,B,Machining,Line 8,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-12-08,C,Assembly,Line 9,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-12-09,A,Machining,Line 10,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-12-10,B,Assembly,Line 11,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-12-11,C,Machining,Line 12,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-12-12,A,Assembly,Line 13,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-12-13,B,Machining,Line 14,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-12-14,C,Assembly,Line 15,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-12-15,A,Machining,Line 16,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-12-16,B,Assembly,Line 17,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-12-17,C,Machining,Line 18,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-12-18,A,Assembly,Line 19,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-12-19,B,Machining,Line 20,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-12-20,C,Assembly,Line 21,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-12-21,A,Machining,Line 22,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-12-22,B,Assembly,Line 23,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-12-23,C,Machining,Line 24,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2026-12-24,A,Assembly,Line 25,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2026-12-25,B,Machining,Line 26,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2026-12-26,C,Assembly,Line 27,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2026-12-27,A,Machining,Line 28,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2026-12-28,B,Assembly,Line 29,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2026-12-29,C,Machining,Line 30,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2026-12-30,A,Assembly,Line 31,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2026-12-31,B,Machining,Line 32,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-01-01,C,Assembly,Line 33,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-01-02,A,Machining,Line 34,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-01-03,B,Assembly,Line 35,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-01-04,C,Machining,Line 36,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-01-05,A,Assembly,Line 37,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-01-06,B,Machining,Line 1,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-01-07,C,Assembly,Line 2,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-01-08,A,Machining,Line 3,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-01-09,B,Assembly,Line 4,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-01-10,C,Machining,Line 5,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-01-11,A,Assembly,Line 6,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-01-12,B,Machining,Line 7,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-01-13,C,Assembly,Line 8,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-01-14,A,Machining,Line 9,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-01-15,B,Assembly,Line 10,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-01-16,C,Machining,Line 11,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-01-17,A,Assembly,Line 12,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-01-18,B,Machining,Line 13,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-01-19,C,Assembly,Line 14,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-01-20,A,Machining,Line 15,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-01-21,B,Assembly,Line 16,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-01-22,C,Machining,Line 17,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-01-23,A,Assembly,Line 18,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-01-24,B,Machining,Line 19,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-01-25,C,Assembly,Line 20,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-01-26,A,Machining,Line 21,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-01-27,B,Assembly,Line 22,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-01-28,C,Machining,Line 23,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-01-29,A,Assembly,Line 24,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-01-30,B,Machining,Line 25,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-01-31,C,Assembly,Line 26,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-02-01,A,Machining,Line 27,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-02-02,B,Assembly,Line 28,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-02-03,C,Machining,Line 29,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-02-04,A,Assembly,Line 30,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-02-05,B,Machining,Line 31,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-02-06,C,Assembly,Line 32,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-02-07,A,Machining,Line 33,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-02-08,B,Assembly,Line 34,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-02-09,C,Machining,Line 35,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-02-10,A,Assembly,Line 36,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-02-11,B,Machining,Line 37,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-02-12,C,Assembly,Line 1,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-02-13,A,Machining,Line 2,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-02-14,B,Assembly,Line 3,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-02-15,C,Machining,Line 4,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-02-16,A,Assembly,Line 5,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-02-17,B,Machining,Line 6,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-02-18,C,Assembly,Line 7,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-02-19,A,Machining,Line 8,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-02-20,B,Assembly,Line 9,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-02-21,C,Machining,Line 10,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-02-22,A,Assembly,Line 11,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-02-23,B,Machining,Line 12,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-02-24,C,Assembly,Line 13,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-02-25,A,Machining,Line 14,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-02-26,B,Assembly,Line 15,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-02-27,C,Machining,Line 16,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-02-28,A,Assembly,Line 17,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-03-01,B,Machining,Line 18,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-03-02,C,Assembly,Line 19,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-03-03,A,Machining,Line 20,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-03-04,B,Assembly,Line 21,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-03-05,C,Machining,Line 22,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-03-06,A,Assembly,Line 23,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-03-07,B,Machining,Line 24,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-03-08,C,Assembly,Line 25,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-03-09,A,Machining,Line 26,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-03-10,B,Assembly,Line 27,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-03-11,C,Machining,Line 28,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-03-12,A,Assembly,Line 29,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-03-13,B,Machining,Line 30,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-03-14,C,Assembly,Line 31,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-03-15,A,Machining,Line 32,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-03-16,B,Assembly,Line 33,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-03-17,C,Machining,Line 34,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-03-18,A,Assembly,Line 35,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-03-19,B,Machining,Line 36,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-03-20,C,Assembly,Line 37,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-03-21,A,Machining,Line 1,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-03-22,B,Assembly,Line 2,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-03-23,C,Machining,Line 3,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-03-24,A,Assembly,Line 4,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-03-25,B,Machining,Line 5,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-03-26,C,Assembly,Line 6,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-03-27,A,Machining,Line 7,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-03-28,B,Assembly,Line 8,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-03-29,C,Machining,Line 9,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-03-30,A,Assembly,Line 10,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-03-31,B,Machining,Line 11,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-04-01,C,Assembly,Line 12,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-04-02,A,Machining,Line 13,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-04-03,B,Assembly,Line 14,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-04-04,C,Machining,Line 15,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-04-05,A,Assembly,Line 16,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-04-06,B,Machining,Line 17,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-04-07,C,Assembly,Line 18,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-04-08,A,Machining,Line 19,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-04-09,B,Assembly,Line 20,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-04-10,C,Machining,Line 21,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-04-11,A,Assembly,Line 22,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-04-12,B,Machining,Line 23,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-04-13,C,Assembly,Line 24,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-04-14,A,Machining,Line 25,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-04-15,B,Assembly,Line 26,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-04-16,C,Machining,Line 27,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-04-17,A,Assembly,Line 28,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-04-18,B,Machining,Line 29,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-04-19,C,Assembly,Line 30,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-04-20,A,Machining,Line 31,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-04-21,B,Assembly,Line 32,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-04-22,C,Machining,Line 33,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-04-23,A,Assembly,Line 34,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-04-24,B,Machining,Line 35,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-04-25,C,Assembly,Line 36,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-04-26,A,Machining,Line 37,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-04-27,B,Assembly,Line 1,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-04-28,C,Machining,Line 2,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-04-29,A,Assembly,Line 3,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-04-30,B,Machining,Line 4,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-05-01,C,Assembly,Line 5,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-05-02,A,Machining,Line 6,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-05-03,B,Assembly,Line 7,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-05-04,C,Machining,Line 8,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-05-05,A,Assembly,Line 9,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-05-06,B,Machining,Line 10,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-05-07,C,Assembly,Line 11,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-05-08,A,Machining,Line 12,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-05-09,B,Assembly,Line 13,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-05-10,C,Machining,Line 14,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-05-11,A,Assembly,Line 15,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-05-12,B,Machining,Line 16,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-05-13,C,Assembly,Line 17,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-05-14,A,Machining,Line 18,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-05-15,B,Assembly,Line 19,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-05-16,C,Machining,Line 20,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-05-17,A,Assembly,Line 21,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-05-18,B,Machining,Line 22,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-05-19,C,Assembly,Line 23,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-05-20,A,Machining,Line 24,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-05-21,B,Assembly,Line 25,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-05-22,C,Machining,Line 26,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-05-23,A,Assembly,Line 27,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-05-24,B,Machining,Line 28,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-05-25,C,Assembly,Line 29,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-05-26,A,Machining,Line 30,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-05-27,B,Assembly,Line 31,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-05-28,C,Machining,Line 32,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-05-29,A,Assembly,Line 33,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-05-30,B,Machining,Line 34,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-05-31,C,Assembly,Line 35,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-06-01,A,Machining,Line 36,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-06-02,B,Assembly,Line 37,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-06-03,C,Machining,Line 1,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-06-04,A,Assembly,Line 2,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-06-05,B,Machining,Line 3,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-06-06,C,Assembly,Line 4,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-06-07,A,Machining,Line 5,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-06-08,B,Assembly,Line 6,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-06-09,C,Machining,Line 7,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-06-10,A,Assembly,Line 8,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-06-11,B,Machining,Line 9,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-06-12,C,Assembly,Line 10,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-06-13,A,Machining,Line 11,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-06-14,B,Assembly,Line 12,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-06-15,C,Machining,Line 13,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-06-16,A,Assembly,Line 14,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-06-17,B,Machining,Line 15,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-06-18,C,Assembly,Line 16,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-06-19,A,Machining,Line 17,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-06-20,B,Assembly,Line 18,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-06-21,C,Machining,Line 19,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-06-22,A,Assembly,Line 20,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-06-23,B,Machining,Line 21,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-06-24,C,Assembly,Line 22,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-06-25,A,Machining,Line 23,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-06-26,B,Assembly,Line 24,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-06-27,C,Machining,Line 25,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-06-28,A,Assembly,Line 26,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-06-29,B,Machining,Line 27,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-06-30,C,Assembly,Line 28,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-07-01,A,Machining,Line 29,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-07-02,B,Assembly,Line 30,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-07-03,C,Machining,Line 31,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-07-04,A,Assembly,Line 32,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-07-05,B,Machining,Line 33,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-07-06,C,Assembly,Line 34,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-07-07,A,Machining,Line 35,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-07-08,B,Assembly,Line 36,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-07-09,C,Machining,Line 37,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-07-10,A,Assembly,Line 1,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-07-11,B,Machining,Line 2,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-07-12,C,Assembly,Line 3,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-07-13,A,Machining,Line 4,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-07-14,B,Assembly,Line 5,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-07-15,C,Machining,Line 6,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-07-16,A,Assembly,Line 7,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-07-17,B,Machining,Line 8,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-07-18,C,Assembly,Line 9,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-07-19,A,Machining,Line 10,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-07-20,B,Assembly,Line 11,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-07-21,C,Machining,Line 12,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-07-22,A,Assembly,Line 13,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-07-23,B,Machining,Line 14,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-07-24,C,Assembly,Line 15,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-07-25,A,Machining,Line 16,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-07-26,B,Assembly,Line 17,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-07-27,C,Machining,Line 18,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-07-28,A,Assembly,Line 19,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-07-29,B,Machining,Line 20,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-07-30,C,Assembly,Line 21,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-07-31,A,Machining,Line 22,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-08-01,B,Assembly,Line 23,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-08-02,C,Machining,Line 24,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-08-03,A,Assembly,Line 25,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-08-04,B,Machining,Line 26,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-08-05,C,Assembly,Line 27,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-08-06,A,Machining,Line 28,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-08-07,B,Assembly,Line 29,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-08-08,C,Machining,Line 30,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-08-09,A,Assembly,Line 31,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-08-10,B,Machining,Line 32,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-08-11,C,Assembly,Line 33,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-08-12,A,Machining,Line 34,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-08-13,B,Assembly,Line 35,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-08-14,C,Machining,Line 36,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-08-15,A,Assembly,Line 37,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-08-16,B,Machining,Line 1,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-08-17,C,Assembly,Line 2,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-08-18,A,Machining,Line 3,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-08-19,B,Assembly,Line 4,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-08-20,C,Machining,Line 5,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-08-21,A,Assembly,Line 6,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-08-22,B,Machining,Line 7,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-08-23,C,Assembly,Line 8,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-08-24,A,Machining,Line 9,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-08-25,B,Assembly,Line 10,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-08-26,C,Machining,Line 11,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-08-27,A,Assembly,Line 12,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-08-28,B,Machining,Line 13,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-08-29,C,Assembly,Line 14,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-08-30,A,Machining,Line 15,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-08-31,B,Assembly,Line 16,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-09-01,C,Machining,Line 17,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-09-02,A,Assembly,Line 18,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-09-03,B,Machining,Line 19,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-09-04,C,Assembly,Line 20,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-09-05,A,Machining,Line 21,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-09-06,B,Assembly,Line 22,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-09-07,C,Machining,Line 23,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-09-08,A,Assembly,Line 24,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-09-09,B,Machining,Line 25,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-09-10,C,Assembly,Line 26,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-09-11,A,Machining,Line 27,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-09-12,B,Assembly,Line 28,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-09-13,C,Machining,Line 29,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-09-14,A,Assembly,Line 30,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-09-15,B,Machining,Line 31,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-09-16,C,Assembly,Line 32,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-09-17,A,Machining,Line 33,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-09-18,B,Assembly,Line 34,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-09-19,C,Machining,Line 35,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-09-20,A,Assembly,Line 36,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-09-21,B,Machining,Line 37,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-09-22,C,Assembly,Line 1,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-09-23,A,Machining,Line 2,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-09-24,B,Assembly,Line 3,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-09-25,C,Machining,Line 4,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-09-26,A,Assembly,Line 5,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-09-27,B,Machining,Line 6,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-09-28,C,Assembly,Line 7,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-09-29,A,Machining,Line 8,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-09-30,B,Assembly,Line 9,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-10-01,C,Machining,Line 10,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-10-02,A,Assembly,Line 11,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-10-03,B,Machining,Line 12,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-10-04,C,Assembly,Line 13,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-10-05,A,Machining,Line 14,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-10-06,B,Assembly,Line 15,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-10-07,C,Machining,Line 16,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-10-08,A,Assembly,Line 17,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-10-09,B,Machining,Line 18,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-10-10,C,Assembly,Line 19,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-10-11,A,Machining,Line 20,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-10-12,B,Assembly,Line 21,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-10-13,C,Machining,Line 22,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-10-14,A,Assembly,Line 23,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-10-15,B,Machining,Line 24,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-10-16,C,Assembly,Line 25,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-10-17,A,Machining,Line 26,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-10-18,B,Assembly,Line 27,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-10-19,C,Machining,Line 28,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-10-20,A,Assembly,Line 29,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-10-21,B,Machining,Line 30,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-10-22,C,Assembly,Line 31,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-10-23,A,Machining,Line 32,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-10-24,B,Assembly,Line 33,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-10-25,C,Machining,Line 34,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-10-26,A,Assembly,Line 35,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-10-27,B,Machining,Line 36,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-10-28,C,Assembly,Line 37,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-10-29,A,Machining,Line 1,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-10-30,B,Assembly,Line 2,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-10-31,C,Machining,Line 3,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-11-01,A,Assembly,Line 4,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-11-02,B,Machining,Line 5,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-11-03,C,Assembly,Line 6,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-11-04,A,Machining,Line 7,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-11-05,B,Assembly,Line 8,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-11-06,C,Machining,Line 9,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-11-07,A,Assembly,Line 10,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-11-08,B,Machining,Line 11,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-11-09,C,Assembly,Line 12,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-11-10,A,Machining,Line 13,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-11-11,B,Assembly,Line 14,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-11-12,C,Machining,Line 15,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-11-13,A,Assembly,Line 16,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-11-14,B,Machining,Line 17,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-11-15,C,Assembly,Line 18,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-11-16,A,Machining,Line 19,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-11-17,B,Assembly,Line 20,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-11-18,C,Machining,Line 21,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-11-19,A,Assembly,Line 22,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-11-20,B,Machining,Line 23,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-11-21,C,Assembly,Line 24,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-11-22,A,Machining,Line 25,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-11-23,B,Assembly,Line 26,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-11-24,C,Machining,Line 27,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-11-25,A,Assembly,Line 28,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-11-26,B,Machining,Line 29,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-11-27,C,Assembly,Line 30,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-11-28,A,Machining,Line 31,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-11-29,B,Assembly,Line 32,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-11-30,C,Machining,Line 33,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-12-01,A,Assembly,Line 34,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-12-02,B,Machining,Line 35,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-12-03,C,Assembly,Line 36,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-12-04,A,Machining,Line 37,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-12-05,B,Assembly,Line 1,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-12-06,C,Machining,Line 2,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-12-07,A,Assembly,Line 3,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-12-08,B,Machining,Line 4,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-12-09,C,Assembly,Line 5,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-12-10,A,Machining,Line 6,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-12-11,B,Assembly,Line 7,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-12-12,C,Machining,Line 8,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-12-13,A,Assembly,Line 9,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-12-14,B,Machining,Line 10,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-12-15,C,Assembly,Line 11,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-12-16,A,Machining,Line 12,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-12-17,B,Assembly,Line 13,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-12-18,C,Machining,Line 14,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-12-19,A,Assembly,Line 15,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-12-20,B,Machining,Line 16,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-12-21,C,Assembly,Line 17,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-12-22,A,Machining,Line 18,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-12-23,B,Assembly,Line 19,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2027-12-24,C,Machining,Line 20,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2027-12-25,A,Assembly,Line 21,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2027-12-26,B,Machining,Line 22,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2027-12-27,C,Assembly,Line 23,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2027-12-28,A,Machining,Line 24,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2027-12-29,B,Assembly,Line 25,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2027-12-30,C,Machining,Line 26,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2027-12-31,A,Assembly,Line 27,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-01-01,B,Machining,Line 28,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-01-02,C,Assembly,Line 29,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-01-03,A,Machining,Line 30,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-01-04,B,Assembly,Line 31,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-01-05,C,Machining,Line 32,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-01-06,A,Assembly,Line 33,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-01-07,B,Machining,Line 34,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-01-08,C,Assembly,Line 35,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-01-09,A,Machining,Line 36,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-01-10,B,Assembly,Line 37,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-01-11,C,Machining,Line 1,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-01-12,A,Assembly,Line 2,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-01-13,B,Machining,Line 3,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-01-14,C,Assembly,Line 4,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-01-15,A,Machining,Line 5,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-01-16,B,Assembly,Line 6,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-01-17,C,Machining,Line 7,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-01-18,A,Assembly,Line 8,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-01-19,B,Machining,Line 9,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-01-20,C,Assembly,Line 10,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-01-21,A,Machining,Line 11,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-01-22,B,Assembly,Line 12,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-01-23,C,Machining,Line 13,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-01-24,A,Assembly,Line 14,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-01-25,B,Machining,Line 15,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-01-26,C,Assembly,Line 16,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-01-27,A,Machining,Line 17,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-01-28,B,Assembly,Line 18,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-01-29,C,Machining,Line 19,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-01-30,A,Assembly,Line 20,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-01-31,B,Machining,Line 21,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-02-01,C,Assembly,Line 22,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-02-02,A,Machining,Line 23,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-02-03,B,Assembly,Line 24,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-02-04,C,Machining,Line 25,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-02-05,A,Assembly,Line 26,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-02-06,B,Machining,Line 27,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-02-07,C,Assembly,Line 28,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-02-08,A,Machining,Line 29,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-02-09,B,Assembly,Line 30,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-02-10,C,Machining,Line 31,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-02-11,A,Assembly,Line 32,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-02-12,B,Machining,Line 33,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-02-13,C,Assembly,Line 34,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-02-14,A,Machining,Line 35,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-02-15,B,Assembly,Line 36,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-02-16,C,Machining,Line 37,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-02-17,A,Assembly,Line 1,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-02-18,B,Machining,Line 2,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-02-19,C,Assembly,Line 3,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-02-20,A,Machining,Line 4,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-02-21,B,Assembly,Line 5,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-02-22,C,Machining,Line 6,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-02-23,A,Assembly,Line 7,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-02-24,B,Machining,Line 8,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-02-25,C,Assembly,Line 9,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-02-26,A,Machining,Line 10,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-02-27,B,Assembly,Line 11,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-02-28,C,Machining,Line 12,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-02-29,A,Assembly,Line 13,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-03-01,B,Machining,Line 14,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-03-02,C,Assembly,Line 15,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-03-03,A,Machining,Line 16,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-03-04,B,Assembly,Line 17,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-03-05,C,Machining,Line 18,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-03-06,A,Assembly,Line 19,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-03-07,B,Machining,Line 20,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-03-08,C,Assembly,Line 21,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-03-09,A,Machining,Line 22,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-03-10,B,Assembly,Line 23,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-03-11,C,Machining,Line 24,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-03-12,A,Assembly,Line 25,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-03-13,B,Machining,Line 26,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-03-14,C,Assembly,Line 27,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-03-15,A,Machining,Line 28,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-03-16,B,Assembly,Line 29,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-03-17,C,Machining,Line 30,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-03-18,A,Assembly,Line 31,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-03-19,B,Machining,Line 32,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-03-20,C,Assembly,Line 33,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-03-21,A,Machining,Line 34,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-03-22,B,Assembly,Line 35,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-03-23,C,Machining,Line 36,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-03-24,A,Assembly,Line 37,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-03-25,B,Machining,Line 1,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-03-26,C,Assembly,Line 2,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-03-27,A,Machining,Line 3,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-03-28,B,Assembly,Line 4,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-03-29,C,Machining,Line 5,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-03-30,A,Assembly,Line 6,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-03-31,B,Machining,Line 7,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-04-01,C,Assembly,Line 8,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-04-02,A,Machining,Line 9,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-04-03,B,Assembly,Line 10,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-04-04,C,Machining,Line 11,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-04-05,A,Assembly,Line 12,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-04-06,B,Machining,Line 13,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-04-07,C,Assembly,Line 14,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-04-08,A,Machining,Line 15,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-04-09,B,Assembly,Line 16,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-04-10,C,Machining,Line 17,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-04-11,A,Assembly,Line 18,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-04-12,B,Machining,Line 19,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-04-13,C,Assembly,Line 20,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-04-14,A,Machining,Line 21,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-04-15,B,Assembly,Line 22,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-04-16,C,Machining,Line 23,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-04-17,A,Assembly,Line 24,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-04-18,B,Machining,Line 25,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-04-19,C,Assembly,Line 26,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-04-20,A,Machining,Line 27,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-04-21,B,Assembly,Line 28,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-04-22,C,Machining,Line 29,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-04-23,A,Assembly,Line 30,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-04-24,B,Machining,Line 31,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-04-25,C,Assembly,Line 32,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-04-26,A,Machining,Line 33,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-04-27,B,Assembly,Line 34,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-04-28,C,Machining,Line 35,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-04-29,A,Assembly,Line 36,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-04-30,B,Machining,Line 37,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-05-01,C,Assembly,Line 1,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-05-02,A,Machining,Line 2,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-05-03,B,Assembly,Line 3,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-05-04,C,Machining,Line 4,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-05-05,A,Assembly,Line 5,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-05-06,B,Machining,Line 6,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-05-07,C,Assembly,Line 7,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-05-08,A,Machining,Line 8,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-05-09,B,Assembly,Line 9,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-05-10,C,Machining,Line 10,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-05-11,A,Assembly,Line 11,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-05-12,B,Machining,Line 12,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-05-13,C,Assembly,Line 13,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-05-14,A,Machining,Line 14,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-05-15,B,Assembly,Line 15,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-05-16,C,Machining,Line 16,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-05-17,A,Assembly,Line 17,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-05-18,B,Machining,Line 18,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-05-19,C,Assembly,Line 19,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-05-20,A,Machining,Line 20,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-05-21,B,Assembly,Line 21,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-05-22,C,Machining,Line 22,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-05-23,A,Assembly,Line 23,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-05-24,B,Machining,Line 24,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-05-25,C,Assembly,Line 25,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-05-26,A,Machining,Line 26,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-05-27,B,Assembly,Line 27,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-05-28,C,Machining,Line 28,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-05-29,A,Assembly,Line 29,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-05-30,B,Machining,Line 30,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-05-31,C,Assembly,Line 31,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-06-01,A,Machining,Line 32,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-06-02,B,Assembly,Line 33,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-06-03,C,Machining,Line 34,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-06-04,A,Assembly,Line 35,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-06-05,B,Machining,Line 36,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-06-06,C,Assembly,Line 37,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-06-07,A,Machining,Line 1,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-06-08,B,Assembly,Line 2,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-06-09,C,Machining,Line 3,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-06-10,A,Assembly,Line 4,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-06-11,B,Machining,Line 5,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-06-12,C,Assembly,Line 6,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-06-13,A,Machining,Line 7,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-06-14,B,Assembly,Line 8,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-06-15,C,Machining,Line 9,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-06-16,A,Assembly,Line 10,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-06-17,B,Machining,Line 11,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-06-18,C,Assembly,Line 12,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-06-19,A,Machining,Line 13,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-06-20,B,Assembly,Line 14,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-06-21,C,Machining,Line 15,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-06-22,A,Assembly,Line 16,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-06-23,B,Machining,Line 17,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-06-24,C,Assembly,Line 18,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-06-25,A,Machining,Line 19,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-06-26,B,Assembly,Line 20,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-06-27,C,Machining,Line 21,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-06-28,A,Assembly,Line 22,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-06-29,B,Machining,Line 23,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-06-30,C,Assembly,Line 24,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-07-01,A,Machining,Line 25,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-07-02,B,Assembly,Line 26,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-07-03,C,Machining,Line 27,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-07-04,A,Assembly,Line 28,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-07-05,B,Machining,Line 29,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-07-06,C,Assembly,Line 30,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-07-07,A,Machining,Line 31,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-07-08,B,Assembly,Line 32,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-07-09,C,Machining,Line 33,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-07-10,A,Assembly,Line 34,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-07-11,B,Machining,Line 35,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-07-12,C,Assembly,Line 36,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-07-13,A,Machining,Line 37,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-07-14,B,Assembly,Line 1,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-07-15,C,Machining,Line 2,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-07-16,A,Assembly,Line 3,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-07-17,B,Machining,Line 4,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-07-18,C,Assembly,Line 5,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-07-19,A,Machining,Line 6,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-07-20,B,Assembly,Line 7,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-07-21,C,Machining,Line 8,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-07-22,A,Assembly,Line 9,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-07-23,B,Machining,Line 10,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-07-24,C,Assembly,Line 11,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-07-25,A,Machining,Line 12,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-07-26,B,Assembly,Line 13,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-07-27,C,Machining,Line 14,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-07-28,A,Assembly,Line 15,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-07-29,B,Machining,Line 16,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-07-30,C,Assembly,Line 17,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-07-31,A,Machining,Line 18,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-08-01,B,Assembly,Line 19,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-08-02,C,Machining,Line 20,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-08-03,A,Assembly,Line 21,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-08-04,B,Machining,Line 22,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-08-05,C,Assembly,Line 23,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-08-06,A,Machining,Line 24,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-08-07,B,Assembly,Line 25,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-08-08,C,Machining,Line 26,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-08-09,A,Assembly,Line 27,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-08-10,B,Machining,Line 28,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-08-11,C,Assembly,Line 29,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-08-12,A,Machining,Line 30,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-08-13,B,Assembly,Line 31,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-08-14,C,Machining,Line 32,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-08-15,A,Assembly,Line 33,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-08-16,B,Machining,Line 34,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-08-17,C,Assembly,Line 35,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-08-18,A,Machining,Line 36,Station 1,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-08-19,B,Assembly,Line 37,Station 2,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-08-20,C,Machining,Line 1,Station 3,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-08-21,A,Assembly,Line 2,Station 4,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-08-22,B,Machining,Line 3,Station 5,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-08-23,C,Assembly,Line 4,Station 6,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-08-24,A,Machining,Line 5,Station 7,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-08-25,B,Assembly,Line 6,Station 8,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-08-26,C,Machining,Line 7,Station 9,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-08-27,A,Assembly,Line 8,Station 10,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-08-28,B,Machining,Line 9,Station 1,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-08-29,C,Assembly,Line 10,Station 2,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-08-30,A,Machining,Line 11,Station 3,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-08-31,B,Assembly,Line 12,Station 4,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-09-01,C,Machining,Line 13,Station 5,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-09-02,A,Assembly,Line 14,Station 6,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-09-03,B,Machining,Line 15,Station 7,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-09-04,C,Assembly,Line 16,Station 8,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-09-05,A,Machining,Line 17,Station 9,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-09-06,B,Assembly,Line 18,Station 10,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-09-07,C,Machining,Line 19,Station 1,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-09-08,A,Assembly,Line 20,Station 2,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-09-09,B,Machining,Line 21,Station 3,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-09-10,C,Assembly,Line 22,Station 4,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-09-11,A,Machining,Line 23,Station 5,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-09-12,B,Assembly,Line 24,Station 6,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-09-13,C,Machining,Line 25,Station 7,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-09-14,A,Assembly,Line 26,Station 8,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-09-15,B,Machining,Line 27,Station 9,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-09-16,C,Assembly,Line 28,Station 10,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-09-17,A,Machining,Line 29,Station 1,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-09-18,B,Assembly,Line 30,Station 2,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
+2028-09-19,C,Machining,Line 31,Station 3,Motor overheating,Cooling fan blocked,Cleaned cooling fan,Rahul,Closed
+2028-09-20,A,Assembly,Line 32,Station 4,Motor making noise,Worn bearing,Replaced bearing,John,Closed
+2028-09-21,B,Machining,Line 33,Station 5,Machine vibration,Bearing damaged,Replaced bearing,David,Closed
+2028-09-22,C,Assembly,Line 34,Station 6,Conveyor stopped,Sensor failure,Replaced sensor,Amit,Closed
+2028-09-23,A,Machining,Line 35,Station 7,Sensor not detecting,Sensor misalignment,Realigned sensor,Rahul,Closed
+2028-09-24,B,Assembly,Line 36,Station 8,Hydraulic pressure low,Hydraulic leakage,Repaired hydraulic line,John,Closed
+2028-09-25,C,Machining,Line 37,Station 9,Machine temperature high,Cooling system failure,Serviced cooling system,David,Closed
+2028-09-26,A,Assembly,Line 1,Station 10,Abnormal machine noise,Loose component,Tightened component,Amit,Closed
